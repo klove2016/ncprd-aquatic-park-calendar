@@ -2,7 +2,7 @@
   "project": "ncprd-aquatic-park-calendar",
   "status": "error",
   "stale": true,
-  "last_checked": "2026-12-11T13:33:02+00:00",
+  "last_checked": "2026-12-12T13:29:32+00:00",
   "last_success": "2026-11-16T13:47:27+00:00",
   "last_published": "2026-11-16T13:47:27+00:00",
   "stale_after_hours": 36,
@@ -124,13 +124,13 @@
     "Sessions in announced exception windows are withheld until official times are published."
   ],
   "attempted_source": {
-    "schedule_url": "https://cms-assets.ncprd.org/SAG_FALL_2026_Swim_Team_eefe96f909.pdf",
+    "schedule_url": "https://cms-assets.ncprd.org/SAG_FALL_2026_Swim_Team_86c3751248.pdf",
     "link_text": "Aquatic Park Drop-in Schedule and Rates",
-    "sha256": "35bcdc65ecd24bcbd0bbfb3af7638536c6928584b5724ea005c346cbcaa4ba14",
-    "bytes": 411331,
+    "sha256": "6619ace47360e59df81f6d101ca8496824b2c8ae9467c111b866bea1d2dac71f",
+    "bytes": 412530,
     "content_type": "application/pdf",
-    "fetched_at": "2026-12-11T13:33:05+00:00",
-    "first_seen": "2026-12-11T13:33:02+00:00",
+    "fetched_at": "2026-12-12T13:29:35+00:00",
+    "first_seen": "2026-12-12T13:29:32+00:00",
     "parser_version": "1.0.0"
   }
 }
